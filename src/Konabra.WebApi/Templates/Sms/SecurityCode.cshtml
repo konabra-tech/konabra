@@ -1,0 +1,7 @@
+﻿@using Konabra.WebApi.Services.Accounts.Entities
+@using Konabra.WebApi.Services.Accounts.Models
+@model (SendSecurityCodeForm Form, string Subject, string Code)
+
+Use security code @Model.Code to @(Model.Subject.ToLowerInvariant()).
+
+Never share this code with anyone.
